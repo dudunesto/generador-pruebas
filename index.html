@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador Lorem Ipsum</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="app-title">⚙️ Generador de Pruebas</h1>
+        <div class="app-grid">
+        <!-- Widget Lorem Ipsum -->
+        <div class="widget">
+            <h2>📝 Lorem Ipsum</h2>
+
+            <div class="controls">
+                <label for="paragraphs">Párrafos:</label>
+                <select id="paragraphs">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4" selected>4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+
+            <button id="generateBtn" class="btn-generate">Generar</button>
+
+            <textarea id="output" placeholder="Tu texto aparecerá aquí..." readonly></textarea>
+
+            <div class="counter-container">
+                <span id="charCounter" class="char-counter">0 caracteres</span>
+            </div>
+
+            <button id="copyBtn" class="btn-copy">Copiar</button>
+        </div>
+
+        <!-- Widget Emails -->
+        <div class="widget">
+            <h2>📧 Emails de Prueba</h2>
+
+            <div class="controls">
+                <label for="emailCount">Cantidad:</label>
+                <select id="emailCount">
+                    <option value="1">1</option>
+                    <option value="5" selected>5</option>
+                    <option value="10">10</option>
+                    <option value="20">20</option>
+                </select>
+            </div>
+
+            <div class="controls">
+                <label for="emailDomain">Dominio:</label>
+                <select id="emailDomain">
+                    <option value="example.com">@example.com</option>
+                    <option value="test.com">@test.com</option>
+                    <option value="fake.com">@fake.com</option>
+                    <option value="mail.com">@mail.com</option>
+                </select>
+            </div>
+
+            <button id="generateEmailBtn" class="btn-generate">Generar</button>
+
+            <textarea id="emailOutput" placeholder="Los emails aparecerán aquí..." readonly></textarea>
+
+            <div class="counter-container">
+                <span id="emailCounter" class="char-counter">0 caracteres</span>
+            </div>
+
+            <button id="copyEmailBtn" class="btn-copy">Copiar</button>
+        </div>
+
+        <!-- Widget Contraseñas -->
+        <div class="widget">
+            <h2>🔑 Contraseñas</h2>
+
+            <div class="controls">
+                <label for="passwordLength">Longitud:</label>
+                <select id="passwordLength">
+                    <option value="8">8</option>
+                    <option value="12">12</option>
+                    <option value="16" selected>16</option>
+                    <option value="20">20</option>
+                    <option value="24">24</option>
+                </select>
+            </div>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" id="pwdUppercase" checked>
+                    Mayúsculas
+                </label>
+                <label>
+                    <input type="checkbox" id="pwdNumbers" checked>
+                    Números
+                </label>
+                <label>
+                    <input type="checkbox" id="pwdSymbols" checked>
+                    Símbolos
+                </label>
+            </div>
+
+            <button id="generatePasswordBtn" class="btn-generate">Generar</button>
+
+            <input type="text" id="passwordOutput" placeholder="Tu contraseña aparecerá aquí..." readonly class="password-input">
+
+            <button id="copyPasswordBtn" class="btn-copy">Copiar</button>
+        </div>
+        </div>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="modalMessage" class="modal-message">✅ ¡Copiado!</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

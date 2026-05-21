@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Start-Process index.html\")",
+      "Bash(chromium-cli open *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\BraveSoftware\\\\Brave-Browser\\\\Application\\\\brave.exe\" $filePath)",
+      "PowerShell($filePath = \"c:\\\\Users\\\\sarmi\\\\OneDrive\\\\Documentos\\\\Claude Code\\\\01-Generador LorenIpsum\\\\index.html\")",
+      "PowerShell(\"Brave abierto\")"
+    ]
+  }
+}
